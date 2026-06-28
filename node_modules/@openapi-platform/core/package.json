@@ -1,0 +1,13 @@
+{
+  "name": "@openapi-platform/core",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "../../../dist/packages/core/src/index.js",
+  "types": "../../../dist/packages/core/src/index.d.ts",
+  "scripts": {
+    "build": "tsc -b"
+  },
+  "dependencies": {
+    "@openapi-platform/ir": "0.1.0"
+  }
+}

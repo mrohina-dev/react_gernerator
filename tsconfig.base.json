@@ -1,0 +1,27 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "strict": true,
+    "declaration": true,
+    "declarationMap": true,
+    "sourceMap": true,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true,
+    "skipLibCheck": true,
+    "rootDir": ".",
+    "baseUrl": ".",
+    "paths": {
+      "@openapi-platform/core": ["packages/core/src/index.ts"],
+      "@openapi-platform/ir": ["packages/ir/src/index.ts"],
+      "@openapi-platform/parser": ["packages/parser/src/index.ts"],
+      "@openapi-platform/generators": ["packages/generators/src/index.ts"],
+      "@openapi-platform/writers": ["packages/writers/src/index.ts"],
+      "@openapi-platform/runtime": ["packages/runtime/src/index.ts"],
+      "@openapi-platform/testing": ["packages/testing/src/index.ts"],
+      "@openapi-platform/templates": ["packages/templates/src/index.ts"],
+      "@openapi-platform/plugins": ["packages/plugins/src/index.ts"]
+    }
+  }
+}

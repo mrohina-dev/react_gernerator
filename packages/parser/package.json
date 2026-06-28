@@ -1,0 +1,15 @@
+{
+  "name": "@openapi-platform/parser",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "../../../dist/packages/parser/src/index.js",
+  "types": "../../../dist/packages/parser/src/index.d.ts",
+  "scripts": {
+    "build": "tsc -b"
+  },
+  "dependencies": {
+    "@apidevtools/swagger-parser": "^10.1.0",
+    "@openapi-platform/core": "0.1.0",
+    "@openapi-platform/ir": "0.1.0"
+  }
+}

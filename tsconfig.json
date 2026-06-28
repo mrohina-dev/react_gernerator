@@ -1,0 +1,15 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./packages/ir" },
+    { "path": "./packages/core" },
+    { "path": "./packages/parser" },
+    { "path": "./packages/generators" },
+    { "path": "./packages/writers" },
+    { "path": "./packages/runtime" },
+    { "path": "./packages/testing" },
+    { "path": "./packages/templates" },
+    { "path": "./packages/plugins" },
+    { "path": "./packages/cli" }
+  ]
+}

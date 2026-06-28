@@ -1,0 +1,22 @@
+{
+  "name": "openapi-platform",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "openapi-platform": "../../../dist/packages/cli/src/index.js"
+  },
+  "main": "../../../dist/packages/cli/src/index.js",
+  "types": "../../../dist/packages/cli/src/index.d.ts",
+  "scripts": {
+    "build": "tsc -b"
+  },
+  "dependencies": {
+    "@openapi-platform/core": "0.1.0",
+    "@openapi-platform/generators": "0.1.0",
+    "@openapi-platform/parser": "0.1.0",
+    "@openapi-platform/plugins": "0.1.0",
+    "@openapi-platform/templates": "0.1.0",
+    "@openapi-platform/writers": "0.1.0",
+    "commander": "^12.1.0"
+  }
+}

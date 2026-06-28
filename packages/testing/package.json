@@ -1,0 +1,13 @@
+{
+  "name": "@openapi-platform/testing",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "../../../dist/packages/testing/src/index.js",
+  "types": "../../../dist/packages/testing/src/index.d.ts",
+  "scripts": {
+    "build": "tsc -b"
+  },
+  "dependencies": {
+    "@openapi-platform/core": "0.1.0"
+  }
+}

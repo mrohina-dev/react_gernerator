@@ -1,0 +1,10 @@
+{
+  "name": "@openapi-platform/ir",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "../../../dist/packages/ir/src/index.js",
+  "types": "../../../dist/packages/ir/src/index.d.ts",
+  "scripts": {
+    "build": "tsc -b"
+  }
+}

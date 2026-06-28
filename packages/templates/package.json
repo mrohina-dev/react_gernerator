@@ -1,0 +1,13 @@
+{
+  "name": "@openapi-platform/templates",
+  "version": "0.1.0",
+  "type": "module",
+  "main": "../../../dist/packages/templates/src/index.js",
+  "types": "../../../dist/packages/templates/src/index.d.ts",
+  "scripts": {
+    "build": "tsc -b"
+  },
+  "dependencies": {
+    "@openapi-platform/core": "0.1.0"
+  }
+}
